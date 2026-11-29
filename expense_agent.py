@@ -11,7 +11,7 @@ Setup:
     Get a free key at https://aistudio.google.com  ->  "Get API key"
     PowerShell:  $env:GEMINI_API_KEY="your-key"
 Run:
-    python expense_agent_gemini.py
+    python expense_agent.py
 """
 
 import csv
